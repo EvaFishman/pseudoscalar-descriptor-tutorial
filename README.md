@@ -57,7 +57,7 @@ No proprietary datasets are required.
 - [ASE](https://wiki.fysik.dtu.dk/ase/) (atomic simulation environment)
 - PyTorch, NumPy
 
-## How it works (Feynman-style)
+## How it works 
 
 A molecule's mirror image has the same bond lengths, angles, and atom types. Any descriptor that only looks at those things gives the same number for both — it's "blind" to handedness.
 
