@@ -1,0 +1,6 @@
+numpy>=1.24
+torch>=2.0
+e3nn>=0.5
+ase>=3.22
+rdkit>=2023.03
+mace-torch>=0.3.0
